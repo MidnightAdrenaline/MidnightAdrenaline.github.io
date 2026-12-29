@@ -11,7 +11,7 @@ let items = document.querySelectorAll('.slider .card');
         items[active].style.opacity = 1;
         for(var i = active + 1; i < items.length; i++){
             stt++;
-            items[i].style.transform = `translateX(${120*stt}px) scale(${1 - 0.2*stt}) perspective(16px) rotateY(-1deg)`;
+            items[i].style.transform = `translateX(${45*stt}px) scale(${1 - 0.2*stt}) perspective(50px) rotateX(-1.5deg) rotateY(1deg)`;
             items[i].style.zIndex = -stt;
             items[i].style.filter = 'blur(1px)';
             items[i].style.opacity = stt > 2 ? 0 : 0.7;
@@ -19,7 +19,7 @@ let items = document.querySelectorAll('.slider .card');
         stt = 0;
         for(var i = active - 1; i >= 0; i--){
             stt++;
-            items[i].style.transform = `translateX(${-120*stt}px) scale(${1 - 0.2*stt}) perspective(16px) rotateY(1deg)`;
+            items[i].style.transform = `translateX(${-45*stt}px) scale(${1 - 0.2*stt}) perspective(50px) rotateX(-1.5deg) rotateY(-1deg)`;
             items[i].style.zIndex = -stt;
             items[i].style.filter = 'blur(1px)';
             items[i].style.opacity = stt > 2 ? 0 : 0.7;

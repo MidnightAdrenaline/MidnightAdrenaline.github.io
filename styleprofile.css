@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sample Page</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            background: #fff;
+            color: #111;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 0 0 24px;
+            font-size: 2rem;
+        }
+
+        .headings {
+            display: flex;
+            gap: 20px;
+        }
+
+        .headings h2 {
+            flex: 1;
+            margin: 0;
+            padding: 18px;
+            background: #f5f7fa;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 1.25rem;
+        }
+
+        @media (max-width: 640px) {
+            .headings {
+                flex-direction: column;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Page Title</h1>
+        <div class="headings">
+            <h2>Heading One</h2>
+            <h2>Heading Two</h2>
+        </div>
+    </div>
+</body>
+</html>
