@@ -19,9 +19,8 @@ img.brand{
 .genre-nav {
 	position: absolute;
 	left: 100px;
-	width: 150px;
-	height: 150px;
-
+	width: 125px;
+	height: 125px;
 	font-family: Arial;
 	font-size: 12px;
 	line-height: 17px;
@@ -34,21 +33,22 @@ img.brand{
 		align-items: end; /* this is default */
   }
   .rock {
-	top: 150px;
+	top: 125px;
   }
 
   .alt {
-	top: 300px;
+	top: 250px;
   }
   .metal {
-	top: 450px;
+	top: 375px;
   }
   .hiphop {
-	top: 600px;
+	top: 500px;
   }
   .oldies {
-	top: 750px;
+	top: 625px;
   }
+
 h2{
 	position: relative;
 	top: 5%;
@@ -158,10 +158,10 @@ h3{
     font-size: xxx-large;
     font-family: monospace;
     font-weight: bold;
-    left: 5%;
+    left: 25%;
 	z-index: 999;
 }
 #next{
     left: unset;
-    right: 5%;
+    right: 25%;
 }
